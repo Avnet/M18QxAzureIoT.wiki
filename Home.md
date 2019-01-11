@@ -1,0 +1,2 @@
+Welcome to the M18QxAzureIoT wiki!
+This project is documented on the Element14 web-site. Go to https://www.element14.com/community/groups/internet-of-things/blog/2018/12/03/using-an-avnet-lte-iot-starter-kit-with-microsoft-azure for the details
